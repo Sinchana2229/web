@@ -17,7 +17,7 @@ pipeline {
 
       stage('Push to Docker Hub') {
     steps {
-        withCredentials([usernamePassword(credentialsId: 'dockerhub-creds',
+        withCredentials([usernamePassword(credentialsId: 'global1',
         usernameVariable: 'USER',
         passwordVariable: 'PASS')]) {
 
